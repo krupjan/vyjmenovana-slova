@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Vyjmenovaná slova</title>
-<meta name="claude:search" content="Česká výuková hra na procvičování vyjmenovaných slov a psaní i/y pro 3. třídu. Hráč doplňuje i nebo y do slov a vět, za každé správné slovo padne gól. Klidný fotbalový vzhled v modré a vínové, bez časomíry, s nastavením písmen a obtížnosti pro rodiče. Czech spelling practice game.">
+<meta name="claude:search" content="Česká výuková hra na procvičování vyjmenovaných slov a psaní i/y pro 3. třídu. Hráč doplňuje i nebo y do slov a vět, za každé správné slovo padne gól. Klidný fotbalový vzhled v modré a vínové, bez časomíry, s vlastním vzhledem hráče a nastavením písmen a obtížnosti pro rodiče. Czech spelling practice game.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
@@ -32,29 +32,29 @@ main{flex:1 0 auto;background:var(--paper);display:flex;flex-direction:column;bo
 section{flex:1;width:100%;max-width:860px;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center}
 .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 </style>
-<svg id="scene" viewBox="0 0 800 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Fotbalové hřiště s hráčem, míčem a brankou">
+<svg id="scene" viewBox="150 96 560 204" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Fotbalové hřiště s hráčem, míčem a brankou">
 <defs>
 <pattern id="crowd" width="32" height="24" patternUnits="userSpaceOnUse"><rect width="32" height="24" fill="#0b2657"/><circle cx="8" cy="8" r="5" fill="#9c1444"/><circle cx="24" cy="8" r="5" fill="#2c60b8"/><circle cx="0" cy="20" r="5" fill="#2c60b8"/><circle cx="16" cy="20" r="5" fill="#c9a23a"/><circle cx="32" cy="20" r="5" fill="#2c60b8"/></pattern>
 <pattern id="net" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0H12M0 0V12" stroke="#fff" stroke-width="1.4" opacity=".75"/></pattern>
 <pattern id="kit" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="8" height="16" fill="#1c4ea3"/><rect x="8" width="8" height="16" fill="#9c1444"/></pattern>
 </defs>
-<rect y="60" width="800" height="110" fill="url(#crowd)"/><rect y="52" width="800" height="10" fill="#fff"/>
-<rect y="152" width="800" height="24" fill="#12397d"/><rect y="152" width="800" height="4" fill="#ffcf3f"/>
-<rect y="176" width="800" height="124" fill="#3f9d4d"/>
-<path d="M0 176H100L60 300H0ZM200 176H300L280 300H170ZM400 176H500L510 300H390ZM600 176H700L740 300H625Z" fill="#4bac59"/>
-<path d="M480 238H800M480 238L440 300" stroke="#fff" stroke-width="4" fill="none" opacity=".85"/>
+<rect x="-1600" y="60" width="4000" height="110" fill="url(#crowd)"/><rect x="-1600" y="52" width="4000" height="10" fill="#fff"/>
+<rect x="-1600" y="152" width="4000" height="24" fill="#12397d"/><rect x="-1600" y="152" width="4000" height="4" fill="#ffcf3f"/>
+<rect x="-1600" y="176" width="4000" height="124" fill="#3f9d4d"/>
+<path d="M-1600 176H-1500L-1842 300H-1960ZM-1400 176H-1300L-1606 300H-1724ZM-1200 176H-1100L-1370 300H-1488ZM-1000 176H-900L-1134 300H-1252ZM-800 176H-700L-898 300H-1016ZM-600 176H-500L-662 300H-780ZM-400 176H-300L-426 300H-544ZM-200 176H-100L-190 300H-308ZM0 176H100L46 300H-72ZM200 176H300L282 300H164ZM400 176H500L518 300H400ZM600 176H700L754 300H636ZM800 176H900L990 300H872ZM1000 176H1100L1226 300H1108ZM1200 176H1300L1462 300H1344ZM1400 176H1500L1698 300H1580ZM1600 176H1700L1934 300H1816ZM1800 176H1900L2170 300H2052ZM2000 176H2100L2406 300H2288ZM2200 176H2300L2642 300H2524Z" fill="#4bac59"/>
+<path d="M480 238H2400M480 238L440 300" stroke="#fff" stroke-width="4" fill="none" opacity=".85"/>
 <path d="M525 128H685V232H525Z" fill="#0b2657" opacity=".35"/><path d="M525 128H685V232H525Z" fill="url(#net)"/>
 <path d="M525 236V126H685V236" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
 <ellipse cx="205" cy="279" rx="44" ry="7" fill="#24713a"/>
 <g stroke-linecap="round" stroke-linejoin="round">
-<path d="M196 226L186 270M214 226L232 266" stroke="#e8b48c" stroke-width="13"/>
+<path d="M196 226L186 270M214 226L232 266" stroke="var(--skin,#e8b48c)" stroke-width="13"/>
 <path d="M190 250L186 268M224 250L231 264" stroke="#12397d" stroke-width="14"/>
-<path d="M182 274H200M230 271L246 267" stroke="#1b1b1b" stroke-width="11"/>
+<path d="M182 274H200M230 271L246 267" stroke="var(--boots,#1b1b1b)" stroke-width="11"/>
 <path d="M184 208H226L228 236H208L205 226L201 236H182Z" fill="#12397d"/>
-<path d="M184 166L164 194M224 166L246 188" stroke="#e8b48c" stroke-width="11"/>
+<path d="M184 166L164 194M224 166L246 188" stroke="var(--skin,#e8b48c)" stroke-width="11"/>
 <path d="M184 166L172 183M224 166L237 180" stroke="#9c1444" stroke-width="16"/>
 <path d="M182 158Q205 166 227 158L226 212H184Z" fill="url(#kit)"/>
-<circle cx="205" cy="134" r="24" fill="#f0c09a"/><path d="M181 134Q178 104 207 106Q234 106 229 132Q220 118 205 120Q190 119 181 134Z" fill="#5a3420"/>
+<g id="hairBack"></g><circle cx="205" cy="134" r="24" fill="var(--skin,#e8b48c)"/><g id="hair"></g>
 <circle cx="203" cy="136" r="2.6" fill="#1b1b1b"/><circle cx="219" cy="136" r="2.6" fill="#1b1b1b"/><path d="M204 146Q211 152 218 146" stroke="#8a4b2d" stroke-width="2.6" fill="none"/>
 </g>
 <g id="ball"><circle r="13" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><path d="M0 -6L6 -1L4 6H-4L-6 -1Z" fill="#1b1b1b"/><path d="M0 -6V-12M6 -1L12 -4M4 6L7 11M-4 6L-7 11M-6 -1L-12 -4" stroke="#1b1b1b" stroke-width="2"/></g>
@@ -64,7 +64,7 @@ section{flex:1;width:100%;max-width:860px;margin:auto;display:flex;flex-directio
 <h1>Vyjmenovaná slova</h1>
 <p id="info"></p>
 <button class="main" id="start">Začít zápas</button>
-<div class="row"><button id="toList">Přehled slov</button><button id="toSet">Nastavení pro rodiče</button></div>
+<div class="row"><button id="toMe">Můj hráč</button><button id="toList">Přehled slov</button><button id="toSet">Nastavení pro rodiče</button></div>
 </section>
 
 <style>
@@ -97,15 +97,24 @@ section{flex:1;width:100%;max-width:860px;margin:auto;display:flex;flex-directio
 </section>
 
 <style>
-#list,#set{align-items:stretch;text-align:left;justify-content:flex-start;gap:20px}
+#list,#set,#me{align-items:stretch;text-align:left;justify-content:flex-start;gap:20px}
 #lists h2{color:var(--red);margin-bottom:2px}#lists div{margin-bottom:18px}
 .opts{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
 .opts button{border:3px solid transparent}.opts button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--deep)}
+.opts .sw{width:64px;height:56px;border:4px solid #c3cbe0}.opts .sw[aria-pressed=true]{background:var(--c);border-color:var(--ink);box-shadow:0 0 0 4px var(--gold)}.opts .sw{background:var(--c)}
 .note{font-size:16px;color:#46536f}
 </style>
 <section id="list" hidden>
 <div class="top"><h1>Přehled slov</h1><button class="home">Domů</button></div>
 <div id="lists"></div>
+</section>
+
+<section id="me" hidden>
+<div class="top"><h1>Můj hráč</h1><button class="home">Hotovo</button></div>
+<div><h2>Účes</h2><div class="opts" id="mH"></div></div>
+<div><h2>Barva vlasů</h2><div class="opts" id="mC"></div></div>
+<div><h2>Barva pleti</h2><div class="opts" id="mS"></div></div>
+<div><h2>Kopačky</h2><div class="opts" id="mB"></div></div>
 </section>
 
 <section id="set" hidden>
@@ -243,6 +252,20 @@ function opts(id,list,on,tap){
   const box=$(id);box.textContent='';
   for(const [v,t] of list){const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',on(v));b.onclick=()=>{tap(v);save('vs-cfg',cfg);settings()};box.append(b)}
 }
+const HAIR={kratke:['Krátké','','M181 134Q178 104 207 106Q234 106 229 132Q220 118 205 120Q190 119 181 134Z'],
+kudrnate:['Kudrnaté','','M181 136a8 8 0 0 1-2-13a9 9 0 0 1 8-12a10 10 0 0 1 15-6a10 10 0 0 1 16 2a9 9 0 0 1 11 10a8 8 0 0 1 1 15Q222 120 205 121Q188 120 181 136Z'],
+dlouhe:['Dlouhé','M180 130Q178 104 206 104Q233 104 231 132L233 160Q206 168 178 160Z','M181 134Q178 104 207 106Q234 106 229 132Q218 124 212 114Q198 126 181 134Z'],
+jezek:['Ježek','','M181 132L177 116L187 117L187 105L197 110L204 100L211 109L222 104L222 115L233 116L229 132Q220 119 205 121Q190 120 181 132Z']};
+const HC=[['#5a3420','Hnědá'],['#1f1714','Černá'],['#d9a441','Blond'],['#a8431e','Zrzavá']],SK=[['#f3cda9','Světlá'],['#e8b48c','Střední'],['#b97a50','Tmavší'],['#7a4a2e','Tmavá']],BT=[['#1b1b1b','Černé'],['#ffcf3f','Žluté'],['#ffffff','Bílé'],['#e8447a','Růžové']];
+let me=Object.assign({h:'kratke',c:HC[0][0],s:SK[1][0],b:BT[0][0]},load('vs-me',{}));
+function player(){
+  const sc=$('scene'),path=d=>d?`<path d="${d}" fill="${HC.some(x=>x[0]===me.c)?me.c:HC[0][0]}"/>`:'',h=HAIR[me.h]||HAIR.kratke;
+  sc.style.setProperty('--skin',me.s);sc.style.setProperty('--boots',me.b);
+  $('hairBack').innerHTML=path(h[1]);$('hair').innerHTML=path(h[2])+FACE;
+  const pickBox=(id,list,key,sw)=>{const box=$(id);box.textContent='';for(const [v,t] of list){const b=document.createElement('button');if(sw){b.className='sw';b.style.setProperty('--c',v);b.setAttribute('aria-label',t)}else b.textContent=t;b.setAttribute('aria-pressed',me[key]===v);b.onclick=()=>{me[key]=v;save('vs-me',me);player()};box.append(b)}};
+  pickBox('mH',Object.entries(HAIR).map(([k,v])=>[k,v[0]]),'h');pickBox('mC',HC,'c',1);pickBox('mS',SK,'s',1);pickBox('mB',BT,'b',1);
+}
+const FACE='<circle cx="203" cy="136" r="2.6" fill="#1b1b1b"/><circle cx="219" cy="136" r="2.6" fill="#1b1b1b"/><path d="M204 146Q211 152 218 146" stroke="#5b2a1a" stroke-width="2.6" fill="none"/>';
 function fresh(){g=null;save('vs-game',null)}
 function settings(){
   opts('oL',LET.map(l=>[l,l]),l=>cfg.L.includes(l),l=>{const n=LET.filter(x=>x===l?!cfg.L.includes(l):cfg.L.includes(x));if(n.length){cfg.L=n;fresh()}});
@@ -261,7 +284,7 @@ $('next').onclick=next;$('say').onclick=say;
 $('quit').onclick=()=>{if(g&&!g.q.length)next();else show('home')};
 $('endHome').onclick=()=>show('home');
 for(const b of document.querySelectorAll('.home'))b.onclick=()=>show('home');
-$('toList').onclick=()=>show('list');$('toSet').onclick=()=>show('set');
+player();$('toMe').onclick=()=>show('me');$('toList').onclick=()=>show('list');$('toSet').onclick=()=>show('set');
 let sure=0;
 $('wipe').onclick=e=>{if(!sure){sure=1;e.target.textContent='Opravdu vymazat?';return}sure=0;e.target.textContent='Vymazat pokrok';miss={};save('vs-miss',miss);fresh();settings()};
 document.body.classList.toggle('still',!cfg.mov);
